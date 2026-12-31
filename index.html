@@ -4,179 +4,116 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Uzrast.uz - Yangi yil 2027</title>
+<title>Uzrast.uz - 2027</title>
 <style>
 *{box-sizing:border-box}
 body{
  margin:0;min-height:100vh;padding:25px 12px;
- display:flex;align-items:center;justify-content:center;
- text-align:center;overflow-x:hidden;
+ display:flex;justify-content:center;align-items:center;
+ text-align:center;color:white;font-family:Arial;
  background:radial-gradient(circle,#173d70,#020817);
- color:white;font-family:Arial,sans-serif;
 }
-.card{position:relative;z-index:2;padding:20px 12px;width:100%;max-width:500px}
-h1{font-size:clamp(65px,18vw,140px);margin:10px 0;color:#ffd65a;
-text-shadow:0 0 20px #ffae00,0 0 45px #ff8c00}
-h2{font-size:clamp(24px,6vw,38px)}
-p{font-size:18px;line-height:1.6}
+.card{width:100%;max-width:500px;position:relative;z-index:2}
+h1{font-size:100px;color:#ffd65a;margin:10px}
+h2{font-size:27px}
+p{line-height:1.6}
 button{
- padding:13px 23px;border:0;border-radius:25px;
- background:#ffd65a;color:#14213d;font-size:16px;
- font-weight:bold;cursor:pointer
+ background:#ffd65a;color:#14213d;border:0;
+ padding:14px 22px;border-radius:25px;
+ font-size:16px;font-weight:bold;cursor:pointer
 }
 input{
- width:100%;padding:14px;border-radius:12px;
- border:1px solid #ffd65a;background:#fff;
- font-size:16px;margin:12px 0;color:#14213d
+ display:block;width:100%;padding:15px;
+ margin:15px 0;border-radius:12px;
+ border:2px solid #ffd65a;font-size:17px
 }
-.counter-box{margin:18px;color:#ffd65a;font-size:20px;font-weight:bold}
+.counter{color:#ffd65a;font-size:20px;margin:20px}
 .names{
- margin:18px auto;max-height:220px;overflow-y:auto;
- text-align:left;background:rgba(255,255,255,.09);
- border:1px solid #ffd65a;border-radius:14px;padding:12px
+ background:#ffffff15;border:1px solid #ffd65a;
+ border-radius:12px;padding:12px;margin-top:15px;
+ max-height:200px;overflow:auto;text-align:left
 }
-.names div{padding:9px;border-bottom:1px solid #ffffff30}
-.contacts{margin-top:20px}
-.contacts a{
- display:inline-flex;align-items:center;gap:8px;
- text-decoration:none;color:white;
- background:rgba(255,255,255,.12);
- border:1px solid #ffd65a;padding:12px 18px;border-radius:25px
+.names div{padding:8px;border-bottom:1px solid #ffffff30}
+.instagram{
+ display:inline-flex;gap:8px;align-items:center;
+ color:white;text-decoration:none;
+ background:#ffffff20;border:1px solid #ffd65a;
+ padding:12px 20px;border-radius:25px;margin-top:20px
 }
-.snow{position:fixed;top:-20px;color:white;animation:fall linear infinite;pointer-events:none}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-#fireworks{position:fixed;inset:0;pointer-events:none;z-index:1}
 </style>
 </head>
 <body>
-
-<canvas id="fireworks"></canvas>
-
 <div class="card">
- <div style="font-size:42px">🎄 🎁 🎄</div>
- <h1>2027</h1>
- <h2>YANGI YILINGIZ MUBORAK!</h2>
- <p>Yangi yil xonadoningizga baxt,<br>omad, tinchlik va baraka olib kelsin!</p>
- <h3>🇺🇿 Hurmat bilan, Uzrast.uz</h3>
 
- <button onclick="celebrate()">🎆 Bayramni boshlash</button>
+<div style="font-size:40px">🎄 🎁 🎄</div>
+<h1>2027</h1>
+<h2>YANGI YILINGIZ MUBORAK!</h2>
 
- <div class="counter-box">
-  🎉 Tabriklaganlar: <span id="count">0</span> kishi
- </div>
+<p>Yangi yil xonadoningizga baxt,<br>
+omad, tinchlik va baraka olib kelsin!</p>
 
- <input id="personName" type="text" maxlength="40"
- placeholder="Ismingizni yozing...">
+<h3>🇺🇿 Hurmat bilan, Uzrast.uz</h3>
 
- <button onclick="addName()">✍️ Tabrik yo‘llash</button>
+<div class="counter">
+🎉 Tabriklaganlar: <span id="count">0</span> kishi
+</div>
 
- <h3>🎊 Tabrik yo‘llaganlar:</h3>
- <div class="names" id="names">
-  <div>Hozircha ismlar yo‘q</div>
- </div>
+<h3>Ismingizni yozing 👇</h3>
 
- <div class="contacts">
-  <a href="https://www.instagram.com/uzrast.uz/"
-  target="_blank" rel="noopener noreferrer">
-   <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-    <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
-   </svg>
-   @uzrast.uz
-  </a>
- </div>
+<input id="personName" type="text"
+placeholder="Ismingizni kiriting..." maxlength="40">
+
+<button onclick="addName()">🎉 Tabrik yo‘llash</button>
+
+<h3>Tabrik yo‘llaganlar:</h3>
+<div class="names" id="names">Hozircha ismlar yo‘q</div>
+
+<a class="instagram"
+href="https://www.instagram.com/uzrast.uz/"
+target="_blank" rel="noopener">
+<svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor">
+<path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+</svg>
+@uzrast.uz
+</a>
+
 </div>
 
 <script>
-// Qor
-for(let i=0;i<50;i++){
- let s=document.createElement('div');
- s.className='snow';
- s.textContent='❄';
- s.style.left=Math.random()*100+'%';
- s.style.animationDuration=(4+Math.random()*7)+'s';
- s.style.animationDelay=Math.random()*5+'s';
- document.body.appendChild(s);
-}
-
-// Ismlar hozircha shu qurilmada saqlanadi
-let people=JSON.parse(localStorage.getItem('uzrast_people')||'[]');
+let people=JSON.parse(localStorage.getItem("uzrast_people")||"[]");
 
 function showNames(){
- document.getElementById('count').textContent=people.length;
- let area=document.getElementById('names');
- area.innerHTML='';
-
- if(!people.length){
-  area.textContent='Hozircha ismlar yo‘q';
-  return;
+ document.getElementById("count").textContent=people.length;
+ let box=document.getElementById("names");
+ box.innerHTML="";
+ if(people.length===0){
+  box.textContent="Hozircha ismlar yo‘q";
  }
-
  people.forEach((name,i)=>{
-  let item=document.createElement('div');
-  item.textContent=(i+1)+'. '+name;
-  area.appendChild(item);
+  let div=document.createElement("div");
+  div.textContent=(i+1)+". "+name;
+  box.appendChild(div);
  });
 }
 
 function addName(){
- let input=document.getElementById('personName');
+ let input=document.getElementById("personName");
  let name=input.value.trim();
 
  if(!name){
-  alert('Iltimos, ismingizni yozing!');
+  alert("Ismingizni yozing!");
+  input.focus();
   return;
  }
 
  people.push(name);
- localStorage.setItem('uzrast_people',JSON.stringify(people));
- input.value='';
+ localStorage.setItem("uzrast_people",JSON.stringify(people));
+ input.value="";
  showNames();
- celebrate();
+ alert("Rahmat! Tabrik qo‘shildi 🎉");
 }
 
 showNames();
-
-// Feyerverk
-const canvas=document.getElementById('fireworks');
-const ctx=canvas.getContext('2d');
-function resize(){
- canvas.width=innerWidth;
- canvas.height=innerHeight;
-}
-resize();
-window.addEventListener('resize',resize);
-
-let sparks=[];
-
-function celebrate(){
- for(let j=0;j<6;j++){
-  let x=Math.random()*canvas.width;
-  let y=Math.random()*canvas.height*.6;
-  for(let i=0;i<35;i++){
-   let a=Math.random()*Math.PI*2;
-   let v=1+Math.random()*4;
-   sparks.push({
-    x,y,dx:Math.cos(a)*v,dy:Math.sin(a)*v,
-    life:60,color:`hsl(${Math.random()*360},100%,65%)`
-   });
-  }
- }
-}
-
-function animate(){
- ctx.clearRect(0,0,canvas.width,canvas.height);
- sparks.forEach(s=>{
-  s.x+=s.dx;s.y+=s.dy;s.life--;
-  ctx.globalAlpha=s.life/60;
-  ctx.fillStyle=s.color;
-  ctx.fillRect(s.x,s.y,3,3);
- });
- ctx.globalAlpha=1;
- sparks=sparks.filter(s=>s.life>0);
- requestAnimationFrame(animate);
-}
-animate();
-setInterval(celebrate,2500);
 </script>
 </body>
 </html>
